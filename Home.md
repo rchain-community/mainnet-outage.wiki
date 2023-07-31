@@ -35,21 +35,21 @@ Requirements:  A user who has Grafana administrative priviledges
     - upload JSON file.  
     - paste the Grafana dashboard URL link.  
     - Paste dashboard JSON text into text area.  
-4. Note: The import process enables you to change the name of the dashboard, pick the data source you want the dashboard to use, and specify any metric prefixes (if the the dashboard uses any).
-## Replicate configuration setup
 
-Grafana by default uses sqlite3 as a local database to hold the configuration information (such as users, dashboards, alerts, etc.).  Below are links with step by step instructions how to migrate your configuration database and to copy the  to copy /etc/grafana/grafana.ini config file.
+4. Note: The import process enables you to change the name of the dashboard, pick the data source you want the dashboard to use, and specify any metric prefixes (if the the dashboard uses any).
+
+## Replicate configuration setup
+Grafana by default uses sqlite3 as a local database to hold the configuration information (such as users, dashboards, alerts, etc.).  Below are links with step by step instructions how to migrate your configuration database and to copy the /etc/grafana/grafana.ini config file.
 
  - [clone a grafana setup to a different server](https://serverfault.com/questions/1067134/clone-a-grafana-setup-to-a-different-server)
  - [How to migrate your configuration database](https://grafana.com/blog/2020/01/13/how-to-migrate-your-configuration-database/)
+
 ## Virtual Server Setup
-
 To install Grafana, you may need to set up a Virtual Server.  
-
 To Be Completed.
+
 ## Grafana Installation
+To be completed.
 
-holding place.  To be completed.
 ## Security / Configuration Setup
-
 To be completed
